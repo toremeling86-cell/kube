@@ -91,10 +91,10 @@
             e.textContent = words;
             return into.appendChild(e);
           };
-          add(card, 'p', 'margin:auto 0 12px;font-size:1.25rem;font-weight:600', "Kubelo couldn't start");
+          add(card, 'p', 'margin:auto 0 12px;font-size:1.25rem;font-weight:600', 'Kubelo couldn’t start');
           // I Android-appen er det WebView som oppdateres.
-          var sh = window.KubeloShell, app = sh && (!sh.platform || sh.platform() === 'android');
-          var text = add(card, 'p', 'margin:0 0 24px;max-width:18.75em;opacity:.8', 'Check your connection and try again. If it keeps happening, update ' + (app ? '' : 'your browser.'));
+          var sh = window.KubeloShell, app = sh && (!sh.platform || sh.platform() === 'android'), ios = sh && !app;
+          var text = add(card, 'p', 'margin:0 0 24px;max-width:18.75em;opacity:.8', (ios ? '' : 'Check your connection and try again. ') + 'If it keeps happening, update ' + (app ? '' : ios ? 'Kubelo and your device’s software.' : 'your browser.'));
           if (app) {
             add(text, 'a', 'color:inherit', 'Android System WebView').href = 'https://play.google.com/store/apps/details?id=com.google.android.webview';
             add(text, 'span', '', ' on Google Play.');
@@ -143,14 +143,15 @@
         setTimeout(show, 25000);
       })();
     </script>
-    <script type="module" crossorigin src="/kube/assets/index-D6Rxw2hQ.js"></script>
+    <script type="module" crossorigin src="/kube/assets/index-BgarZaYi.js"></script>
     <link rel="modulepreload" crossorigin href="/kube/assets/rolldown-runtime-XKyaHtl9.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/react-CFYXFdqO.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/cube-iSAOp81T.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/keys-C0WUKiCO.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/wiping-C43ZGAKh.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/shell-CjKhizNc.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/preload-helper-Ckw8o9UC.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/ChunkBoundary-ByHO_6B4.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/ChunkBoundary-mBXLhgYw.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/core-6Fox2abY.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/prefs-CNxIwf7x.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/lang-BD8RgAdS.js">
@@ -159,10 +160,9 @@
     <link rel="modulepreload" crossorigin href="/kube/assets/features-D4dUVg3H.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/nav-DYoiM6D3.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/identity-B8QrPm73.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/shell-B7K56IN6.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/notation-CaTfMHiJ.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/facelets-CYJmnL7U.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/scrambler-DJByEL1H.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/scrambler-DL28cOga.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/moveText-CaCRAv4G.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/moveDir-C0Ei3OQ2.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/three-D-43MJy7.js">
@@ -177,24 +177,24 @@
     <link rel="modulepreload" crossorigin href="/kube/assets/slices-BmaEEM2j.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/terrainCache-h8bL-JIo.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/lookColors-DPp3Z3Du.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/store-86ajBssU.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/store-CwpixD-W.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/duel-CY_OHoYl.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/smartLinked-B92guKoB.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/store-DoP-5_BL.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/t-2AtTvfdb.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/homePose-CmsBxHkN.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/t-B-cmyscz.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/homePose-h2Kj-BNa.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/tokens-CgVohT2h.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/modeTransition-BJMOx1JU.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/solves-BdrLfcGR.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/learn-CFUvxL3Q.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/learn-uoyi_15T.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/dom-2FXj3HYi.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/cockpit-CrmIAjWZ.js">
+    <link rel="modulepreload" crossorigin href="/kube/assets/cockpit-Wp6bEv2g.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/idle-Urq_uY1z.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/saved-Bs529oWY.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/scanHost-9vhr5cs2.js">
-    <link rel="modulepreload" crossorigin href="/kube/assets/reload-B14rLUsy.js">
-    <link rel="stylesheet" crossorigin href="/kube/assets/cockpit-Do7uNrrw.css">
-    <link rel="stylesheet" crossorigin href="/kube/assets/index-BB-KrBmY.css">
+    <link rel="modulepreload" crossorigin href="/kube/assets/reload-Bx94xdPt.js">
+    <link rel="stylesheet" crossorigin href="/kube/assets/cockpit-D0rlmmNJ.css">
+    <link rel="stylesheet" crossorigin href="/kube/assets/index-BEMgiihY.css">
       <link rel="modulepreload" crossorigin href="/kube/assets/stopt-Bx6ng5aX.js">
     <link rel="modulepreload" crossorigin href="/kube/assets/studioRig-DSd5em_8.js">
   </head>
